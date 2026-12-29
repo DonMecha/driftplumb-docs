@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DriftPlumb for Confluence &amp; Jira — Documentation</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <header>
+    <div class="nav">
+      <a class="brand" href="./index.html">DriftPlumb by KazeGrid Studio</a>
+      <nav class="nav-links">
+        <a class="active" href="./index.html">Docs</a>
+        <a href="./privacy.html">Privacy Policy</a>
+        <a href="./eula.html">EULA</a>
+        <a href="./dpa.html">DPA</a>
+        <a href="./support.html">Support</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <span class="badge">Runs on Atlassian · Zero External Egress · Read-Only</span>
+    <h1>DriftPlumb for Confluence &amp; Jira</h1>
+    <p>DriftPlumb detects specification drift between your Confluence PRDs / technical design docs and their linked Jira issues—without requiring invasive macros, text rewrites, or external servers.</p>
+
+    <div class="grid">
+      <div class="card">
+        <h3>Zero-Syntax Detection</h3>
+        <p>Automatically reads existing Jira Smart Links, Jira Issue macros, and inline issue keys in Confluence ADF pages.</p>
+      </div>
+      <div class="card">
+        <h3>Page Byline &amp; Space Radar</h3>
+        <p>Inspect a single spec from the Confluence byline or audit up to 100 pages across a space with one-click CSV export.</p>
+      </div>
+      <div class="card">
+        <h3>Permission-Aware</h3>
+        <p>Evaluates Jira issues strictly under the viewer's real Atlassian permissions and explicitly flags 403/404 restricted items as partial visibility.</p>
+      </div>
+    </div>
+
+    <h2>Quick Start</h2>
+    <ol>
+      <li>Install <strong>DriftPlumb for Confluence &amp; Jira</strong> from the Atlassian Marketplace on your Confluence Cloud site (Jira Cloud optional for cross-product issue checks).</li>
+      <li>Open any Confluence specification page containing Jira links and click <strong>DriftPlumb Radar</strong> in the page byline.</li>
+      <li>Open <strong>DriftPlumb Radar</strong> in your Confluence Space sidebar to scan multiple pages and tune space thresholds (<code>doneGraceHours</code>, <code>staleDays</code>, <code>maxPagesPerScan</code>).</li>
+    </ol>
+
+    <h2>Drift Signal Rules</h2>
+    <ul>
+      <li><strong>DRIFTED (<code>JIRA_DONE_SPEC_STALE</code>)</strong>: A linked Jira issue moved to Done more than the configured grace period after the Confluence page was last updated.</li>
+      <li><strong>WATCH (<code>SPEC_EDITED_MID_WORK</code>)</strong>: The Confluence page was updated after a linked Jira issue entered In Progress.</li>
+      <li><strong>WATCH (<code>SPEC_STALE_OPEN_WORK</code>)</strong>: The Confluence page exceeds the space stale-day threshold while linked Jira issues remain open.</li>
+      <li><strong>PARTIAL</strong>: One or more linked Jira issues could not be read (HTTP 403/404) under the viewer's current permissions.</li>
+    </ul>
+  </main>
+  <footer>© KazeGrid Studio · DriftPlumb for Confluence &amp; Jira</footer>
+</body>
+</html>

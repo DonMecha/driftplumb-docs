@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — DriftPlumb for Confluence &amp; Jira</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <header>
+    <div class="nav">
+      <a class="brand" href="./index.html">DriftPlumb by KazeGrid Studio</a>
+      <nav class="nav-links">
+        <a href="./index.html">Docs</a>
+        <a class="active" href="./privacy.html">Privacy Policy</a>
+        <a href="./eula.html">EULA</a>
+        <a href="./dpa.html">DPA</a>
+        <a href="./support.html">Support</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <span class="badge">Runs on Atlassian · Zero External Egress</span>
+    <h1>Privacy Policy</h1>
+    <p><em>Effective Date: Upon Atlassian Marketplace Publication</em></p>
+
+    <h2>1. Architecture &amp; Zero External Egress</h2>
+    <p><strong>DriftPlumb for Confluence &amp; Jira</strong> runs entirely on Atlassian Forge infrastructure within Atlassian Cloud. The App declares zero external network egress domains and does not transmit Confluence page content, Jira issue data, or user identifiers to external vendor servers, analytics platforms, or external AI/LLM providers. Data residency inherits your Atlassian Cloud site configuration.</p>
+
+    <h2>2. Data Accessed (Transient In-Tenant Processing)</h2>
+    <ul>
+      <li><code>read:page:confluence</code> &amp; <code>read:space:confluence</code>: Reads page IDs, titles, update timestamps, and ADF link/task structures in browser memory under the active user's permissions.</li>
+      <li><code>read:jira-work</code>: Reads linked Jira issue keys, status categories, updated timestamps, and resolution timestamps under the active user's Jira permissions.</li>
+      <li>No explicit email or profile scopes are requested. Customer-authored Confluence/Jira text may incidentally include personal data (such as names), which is processed solely transiently in the user's browser session.</li>
+    </ul>
+
+    <h2>3. Data Stored</h2>
+    <ul>
+      <li><strong>Stored in Atlassian Forge KVS (<code>storage:app</code>)</strong>: Only small numeric per-space threshold settings (<code>doneGraceHours</code>, <code>staleDays</code>, <code>maxPagesPerScan</code>, <code>maxJiraIssuesPerPage</code>).</li>
+      <li><strong>Not Stored / Not Logged</strong>: Confluence page bodies, Jira descriptions, comments, and user identifiers are never persisted or logged.</li>
+    </ul>
+
+    <h2>4. Retention, Deletion &amp; GDPR / DPA</h2>
+    <p>Uninstalling the App immediately terminates access; Atlassian Forge removes app storage per its uninstall lifecycle. Where EU/UK GDPR applies to transient processing, a standard Data Processing Addendum (DPA) is available upon request through our <a href="./support.html">Support channel</a>.</p>
+  </main>
+  <footer>© KazeGrid Studio · DriftPlumb for Confluence &amp; Jira</footer>
+</body>
+</html>

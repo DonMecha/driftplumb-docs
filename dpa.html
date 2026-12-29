@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Data Processing Addendum (DPA) — DriftPlumb for Confluence &amp; Jira</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <header>
+    <div class="nav">
+      <a class="brand" href="./index.html">DriftPlumb by KazeGrid Studio</a>
+      <nav class="nav-links">
+        <a href="./index.html">Docs</a>
+        <a href="./privacy.html">Privacy Policy</a>
+        <a href="./eula.html">EULA</a>
+        <a class="active" href="./dpa.html">DPA</a>
+        <a href="./support.html">Support</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <span class="badge">Runs on Atlassian · Zero External Egress</span>
+    <h1>Data Processing Addendum (DPA)</h1>
+    <p><em>Effective Date: Upon Atlassian Marketplace Subscription</em></p>
+
+    <h2>1. Scope &amp; Roles</h2>
+    <p>This Data Processing Addendum ("DPA") supplements the <a href="./eula.html">EULA</a> where applicable data protection laws (including EU/UK GDPR) apply to Customer Personal Data transiently accessed by <strong>DriftPlumb for Confluence &amp; Jira</strong> ("the App"). Customer acts as Data Controller and KazeGrid Studio ("Vendor") acts as Data Processor solely to the extent the App processes Customer Personal Data within Atlassian Cloud.</p>
+
+    <h2>2. Processing Architecture &amp; Subprocessors</h2>
+    <ul>
+      <li><strong>Hosting &amp; Execution</strong>: The App runs 100% on Atlassian Forge infrastructure (<code>Runs on Atlassian</code> eligible) with zero external network egress.</li>
+      <li><strong>Subprocessors</strong>: Atlassian Pty Ltd / Atlassian US, Inc. (as the Forge Cloud hosting platform governed by Customer's own Atlassian Data Processing Addendum). Vendor engages <strong>zero</strong> additional external subprocessors.</li>
+      <li><strong>No Persistent Content Storage</strong>: Confluence page bodies, Jira issue details, and user identifiers are evaluated ephemerally in the active user's browser session and are never persisted or logged by Vendor. Only numeric per-space threshold settings are stored in Atlassian Forge KVS.</li>
+    </ul>
+
+    <h2>3. Security, Data Subject Rights &amp; Deletion</h2>
+    <ul>
+      <li><strong>Least Privilege</strong>: Strictly read-only product scopes (<code>read:page:confluence</code>, <code>read:space:confluence</code>, <code>read:jira-work</code>) plus <code>storage:app</code>, executed under the active user's Atlassian permissions.</li>
+      <li><strong>Data Subject Requests</strong>: Because Customer Content remains exclusively within Customer's Atlassian Cloud site and is never copied externally, Customer directly controls access, rectification, and deletion within Atlassian Cloud.</li>
+      <li><strong>Termination &amp; Deletion</strong>: Uninstalling the App immediately revokes access and removes Forge KVS settings under Atlassian's Forge uninstall lifecycle.</li>
+    </ul>
+
+    <h2>4. International Transfers &amp; Contact</h2>
+    <p>No Customer Content is transferred outside Customer's configured Atlassian Cloud data residency region by the App. For DPA inquiries or countersignature requests, contact us via our <a href="./support.html">Support Portal</a>.</p>
+  </main>
+  <footer>© KazeGrid Studio · DriftPlumb for Confluence &amp; Jira</footer>
+</body>
+</html>
